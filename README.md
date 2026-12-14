@@ -60,6 +60,16 @@ FIDO poderá reagir a presença e toque, cumprimentar pessoas conhecidas, observ
 
 Captura de áudio e imagens e qualquer processamento associado devem respeitar a privacidade das pessoas presentes. Os detalhes de consentimento, retenção e processamento serão definidos antes de implementar esses fluxos.
 
+## Estrutura do repositório
+
+```text
+apps/
+├── core/       # Firmware C++ com ESP-IDF para o ESP32-S3
+└── brain/      # Serviço Bun + TypeScript, executado localmente ou em servidor
+```
+
+O serviço `brain` é um backend sem interface web. O protocolo de comunicação entre os serviços será definido quando iniciarmos essa integração.
+
 ## Desenvolvimento
 
-As decisões específicas de implementação serão tomadas conforme o projeto evoluir. Consulte [AGENTS.md](AGENTS.md) para as orientações de trabalho atuais deste repositório.
+O firmware usa ESP-IDF e C++; o serviço `brain` usa Bun e TypeScript. As decisões específicas de implementação serão tomadas conforme o projeto evoluir. Consulte [AGENTS.md](AGENTS.md) para as orientações de trabalho atuais deste repositório.
