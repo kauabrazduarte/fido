@@ -70,6 +70,20 @@ apps/
 
 O serviço `brain` é um backend sem interface web. O protocolo de comunicação entre os serviços será definido quando iniciarmos essa integração.
 
+O núcleo visual da face fica em `apps/core/components/face` e renderiza quadros ARGB8888 de 320×240 em paisagem, sem depender de SDL ou do hardware do display. O display ILI9341 planejado tem resolução física de 240×320; a orientação paisagem será aplicada pelo adaptador do display. `apps/test` é uma prévia desktop que compõe esse mesmo núcleo em uma janela.
+
+### Prévia da face no computador
+
+Com CMake, um compilador C++17 e SDL2 instalados:
+
+```sh
+cmake -S apps/test -B build/face-preview
+cmake --build build/face-preview
+./build/face-preview/fido-face-preview
+```
+
+Pressione `Esc` ou feche a janela para sair.
+
 ## Desenvolvimento
 
 O firmware usa ESP-IDF e C++; o serviço `brain` usa Bun e TypeScript. As decisões específicas de implementação serão tomadas conforme o projeto evoluir. Consulte [AGENTS.md](AGENTS.md) para as orientações de trabalho atuais deste repositório.

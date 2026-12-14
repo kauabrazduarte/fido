@@ -17,6 +17,7 @@ FIDO é um robô físico de companhia inspirado conceitualmente em Fido, de *86:
 - Antes de mudanças, trace o comportamento existente e as invariantes relevantes. Siga as instruções aplicáveis do repositório e explique qualquer conflito antes de prosseguir.
 - Não assuma estrutura de monorepo, bibliotecas, protocolo, provedor, política de memória ou comportamento ainda não definido. Tome decisões locais necessárias apenas quando forem compatíveis com o pedido e fáceis de revisar.
 - A estrutura inicial aprovada é `apps/core` (firmware C++ com ESP-IDF) e `apps/brain` (backend Bun + TypeScript, sem interface web). Mantenha cada serviço independente; não adicione ferramentas de monorepo ou pacotes compartilhados sem necessidade concreta.
+- A renderização portátil e a lógica de animação facial ficam em `apps/core/components/face`, no formato lógico de 320×240 em paisagem; `apps/test` pode fornecer adaptadores de prévia desktop sem mover ou duplicar essa lógica. A orientação física do display deve ser configurada no adaptador quando ele for integrado.
 - Não adicione nem execute testes sem solicitação. Se a tarefa pedir verificação, escolha a menor prova suficiente e relate o resultado.
 
 ## Orientação de produto
