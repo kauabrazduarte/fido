@@ -70,7 +70,7 @@ apps/
 
 O serviço `brain` é um backend sem interface web. O protocolo de comunicação entre os serviços será definido quando iniciarmos essa integração.
 
-O núcleo visual da face fica em `apps/core/components/face` e renderiza quadros ARGB8888 de 320×240 em paisagem, sem depender de SDL ou do hardware do display. O display ILI9341 planejado tem resolução física de 240×320; a orientação paisagem será aplicada pelo adaptador do display. `apps/test` é uma prévia desktop que compõe esse mesmo núcleo em uma janela.
+O núcleo visual da face fica em `apps/core/components/face` e renderiza quadros ARGB8888 de 320×240 em paisagem, sem depender de SDL ou do hardware do display. O rosto usa formas geométricas desenhadas no core, com controles independentes para os olhos e a boca na prévia. O display ILI9341 planejado tem resolução física de 240×320; a orientação paisagem será aplicada pelo adaptador do display. `apps/test` é uma prévia desktop que compõe esse mesmo núcleo em uma janela.
 
 ### Prévia da face no computador
 
